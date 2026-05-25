@@ -1,0 +1,33 @@
+{
+  "name": "video-generator",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k -n API,VITE \"npm:dev:api\" \"npm:dev:client\"",
+    "dev:api": "node server/index.mjs",
+    "dev:client": "vite",
+    "build": "tsc && vite build",
+    "preview": "node server/index.mjs",
+    "test": "tsx --test tests/**/*.test.ts tests/**/*.test.mjs"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/multer": "^2.1.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "concurrently": "^9.2.1",
+    "tsx": "^4.21.0",
+    "typescript": "~6.0.2",
+    "vite": "^8.0.9"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "lucide-react": "^1.8.0",
+    "multer": "^2.1.1",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5"
+  }
+}
